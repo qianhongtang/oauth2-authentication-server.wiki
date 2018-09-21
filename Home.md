@@ -39,8 +39,8 @@ git clone https://github.com/qianhongtang/oauth2-authentication-server.git
 > -P参数自行设定
 
 还可将项目注册为Linux服务运行：
-> sudo ln -s jar包路径 /etc/init.d/服务名
-> sudo service 服务名 start|stop
+* sudo ln -s jar包路径 /etc/init.d/服务名
+* sudo service 服务名 start|stop
 
 ### 2.3 Maven Spring Boot项目方式启动
 mvn spring-boot:run
