@@ -37,6 +37,9 @@ git clone https://github.com/qianhongtang/oauth2-authentication-server.git
 * 方式一：java -jar target/oauth2-authentication-server-0.0.1-SNAPSHOT.jar
 * 方式二：target/oauth2-authentication-server-0.0.1-SNAPSHOT.jar start
 > -P参数自行设定
+> 还可将项目注册为Linux服务运行：
+>>sudo ln -s jar包路径 /etc/init.d/服务名
+>>sudo service 服务名 start|stop
 
 ### 2.3 Maven Spring Boot项目方式启动
 mvn spring-boot:run
