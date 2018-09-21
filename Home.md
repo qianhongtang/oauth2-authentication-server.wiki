@@ -72,8 +72,9 @@ body：{
     redirect_uri: http://localhost:8080/swagger-ui.html
 }
 > code的值为上面获取的值
+
 > redirect_uri为获取token后跳转的路径。
 
 #### 3.2.4 访问系统
 通过上面的步骤获取到token后，携带token就可访问系统：
-通过用户名查询：http://localhost:8080/user/admin?access_token=9890c74f-93d8-44dc-a04b-655b7929b7a6
+* 通过用户名查询：http://localhost:8080/user/admin?access_token=9890c74f-93d8-44dc-a04b-655b7929b7a6
