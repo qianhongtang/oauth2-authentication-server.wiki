@@ -3,13 +3,15 @@
 项目需要数据库mysql、redis，请先安装。
 
 项目可配置多环境，对应不同环境只需要新建不同的application-dev.yml，application-qa.yml，application-prod.yml
-文件即可，每个文件里的配置自行修改不同的环境。在部署的时候通过maven指定运行参数：-Pdev、-Pqa、-Pprod即可，开发环境为默认运行环境。
+文件即可，每个文件里的配置自行修改不同的环境。
+在部署的时候通过maven指定运行参数：-Pdev、-Pqa、-Pprod即可，开发环境为默认运行环境。
 
 ## 1. 安装环境
 ### 1.1 安装jdk1.8
 自行安装
 
 ### 1.2 克隆代码
+
 git clone https://github.com/qianhongtang/oauth2-authentication-server.git
 
 ### 1.3 修改配置
@@ -32,8 +34,8 @@ git clone https://github.com/qianhongtang/oauth2-authentication-server.git
 * 进入项目文件夹
 * mvn clean package -Dmaven.test.skip=true -Pdev
 #### 2.2.2 启动系统
-方式一：java -jar target/oauth2-authentication-server-0.0.1-SNAPSHOT.jar
-方式二：target/oauth2-authentication-server-0.0.1-SNAPSHOT.jar start
+* 方式一：java -jar target/oauth2-authentication-server-0.0.1-SNAPSHOT.jar
+* 方式二：target/oauth2-authentication-server-0.0.1-SNAPSHOT.jar start
 > -P参数自行设定
 
 ### 2.3 Maven Spring Boot项目方式启动
