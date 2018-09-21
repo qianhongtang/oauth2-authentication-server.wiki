@@ -46,9 +46,11 @@ mvn spring-boot:run
 
 ### 3.2 Token访问
 #### 3.2.1 客户端模式
+GET请求获取Token：
 http://localhost:8080/oauth/token?grant_type=client_credentials&scope=select&client_id=client&client_secret=123456
 
 #### 3.2.2 密码模式
+GET请求获取Token：
 http://localhost:8080/oauth/token?username=admin&password=123456&grant_type=password&scope=select&client_id=client&client_secret=123456
 
 #### 3.2.3 授权码模式
