@@ -7,6 +7,7 @@
 
 ## 1. 安装环境
 ### 1.1 安装jdk1.8
+自行安装
 
 ### 1.2 克隆代码
 git clone https://github.com/qianhongtang/oauth2-authentication-server.git
