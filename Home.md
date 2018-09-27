@@ -51,7 +51,13 @@ mvn spring-boot:run
 * 访问资源：http://localhost:8080/swagger-ui.html
 访问接口可以直接通过swagger进行开发测试。
 
+说明：该方式主要是用户自己授权三方系统时使用较多
+
 ### 3.2 Token访问
+
+如果是内部系统，且有用户名密码的情况下，使用用户名密码的方式获取token
+如果是内部系统，且没有用户名密码的情况下，通过客户端模式获取token
+
 #### 3.2.1 客户端模式
 GET请求获取Token：
 http://localhost:8080/oauth/token?grant_type=client_credentials&scope=select&client_id=client&client_secret=123456
